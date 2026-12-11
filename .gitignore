@@ -1,0 +1,19 @@
+# Compiled files
+*.exe
+*.out
+*.o
+*.obj
+*.class
+__pycache__/
+*.py[cod]
+
+# Local tools
+.vscode/
+.idea/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
