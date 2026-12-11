@@ -1,0 +1,62 @@
+# Study
+
+**Algorithms · Data Structures · Computer Science**
+
+C언어를 시작으로 문제 해결 능력과 컴퓨터공학의 기초를 체계적으로 기록하는 학습 저장소입니다.
+
+## Learning roadmap
+
+| Area | Contents |
+| --- | --- |
+| [Baekjoon](baekjoon/) | 난이도별 문제 풀이 및 오답 분석 |
+| [Programmers](programmers/) | 레벨별 코딩 테스트 연습 |
+| [Data structures](data-structures/) | 배열, 연결 리스트, 스택, 큐, 트리, 그래프 |
+| [Algorithms](algorithms/) | 정렬, 탐색, DFS/BFS, DP 등 |
+| [CS notes](cs-notes/) | 운영체제, 네트워크, 데이터베이스, 컴퓨터 구조, 보안 |
+| [Templates](templates/) | 문제 풀이 및 개념 정리 양식 |
+
+## Study workflow
+
+1. 문제를 읽고 입력·출력 및 제약조건을 정리한다.
+2. 먼저 직접 접근법을 생각하고 구현한다.
+3. 반례와 경계값을 테스트한다.
+4. 틀린 이유와 수정 과정을 기록한다.
+5. 시간·공간 복잡도를 분석한다.
+
+## Repository convention
+
+문제 번호별 폴더에 풀이 코드와 설명을 함께 기록합니다.
+
+```text
+baekjoon/
+  bronze/
+    <problem-id>/
+      solution.c
+      README.md
+```
+
+다른 언어로 다시 풀 경우 `solution.py`, `Main.java` 등을 같은 폴더에 추가합니다.
+
+## Compile & run
+
+C (GCC):
+
+```bash
+gcc -std=c11 -Wall -Wextra solution.c -o solution
+./solution
+```
+
+Windows PowerShell에서는 `gcc -std=c11 -Wall -Wextra solution.c -o solution.exe` 후 `.\solution.exe`로 실행합니다.
+
+## Commit convention
+
+- `solve: BOJ <problem-id>` — 문제 풀이 추가
+- `fix: BOJ <problem-id>` — 풀이 수정
+- `docs: explain <topic>` — 개념 및 오답 정리
+- `refactor: improve <problem-id>` — 코드 개선
+
+## Progress
+
+아직 풀이를 등록하지 않았습니다. 실제 학습 기록을 기반으로 업데이트합니다.
+
+문제 원문 전체나 다른 사람의 풀이를 무단 복제하지 않고, 출처 링크와 직접 작성한 코드·설명을 중심으로 기록합니다.
