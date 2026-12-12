@@ -57,6 +57,10 @@ Windows PowerShell에서는 `gcc -std=c11 -Wall -Wextra solution.c -o solution.e
 
 ## Progress
 
-아직 풀이를 등록하지 않았습니다. 실제 학습 기록을 기반으로 업데이트합니다.
+| Problem | Difficulty | Language | Date |
+| --- | --- | --- | --- |
+| [10808 — 알파벳 개수](baekjoon/bronze/10808/) | Bronze IV | C | 2026-12-12 |
+
+등록한 풀이: 1개
 
 문제 원문 전체나 다른 사람의 풀이를 무단 복제하지 않고, 출처 링크와 직접 작성한 코드·설명을 중심으로 기록합니다.
