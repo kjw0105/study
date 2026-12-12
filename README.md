@@ -61,7 +61,8 @@ Windows PowerShell에서는 `gcc -std=c11 -Wall -Wextra solution.c -o solution.e
 | --- | --- | --- | --- |
 | [10808 — 알파벳 개수](baekjoon/bronze/10808/) | Bronze IV | C | 2026-12-12 |
 | [10809 — 알파벳 찾기](baekjoon/bronze/10809/) | Bronze II | C | 2026-12-12 |
+| [10988 — 팰린드롬인지 확인하기](baekjoon/bronze/10988/) | Bronze II | C | 2026-12-12 |
 
-등록한 풀이: 2개
+등록한 풀이: 3개
 
 문제 원문 전체나 다른 사람의 풀이를 무단 복제하지 않고, 출처 링크와 직접 작성한 코드·설명을 중심으로 기록합니다.
