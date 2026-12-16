@@ -63,7 +63,8 @@ Windows PowerShell에서는 `gcc -std=c11 -Wall -Wextra solution.c -o solution.e
 | [10809 — 알파벳 찾기](baekjoon/bronze/10809/) | Bronze II | C | 2026-12-12 |
 | [10988 — 팰린드롬인지 확인하기](baekjoon/bronze/10988/) | Bronze II | C | 2026-12-12 |
 | [1157 — 단어 공부](baekjoon/bronze/1157/) | Bronze I | C | 2026-12-13 |
+| [12916 — 문자열 내 p와 y의 개수](programmers/level1/12916/) | Lv.1 | Python | 2026-12-16 |
 
-등록한 풀이: 4개
+등록한 풀이: 5개
 
 문제 원문 전체나 다른 사람의 풀이를 무단 복제하지 않고, 출처 링크와 직접 작성한 코드·설명을 중심으로 기록합니다.
