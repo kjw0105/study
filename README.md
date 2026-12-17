@@ -68,7 +68,8 @@ Windows PowerShell에서는 `gcc -std=c11 -Wall -Wextra solution.c -o solution.e
 | [12930 — 이상한 문자 만들기](programmers/level1/12930/) | Lv.1 | Python | 2026-12-17 |
 | [12926 — 시저 암호](programmers/level1/12926/) | Lv.1 | Python | 2026-12-18 |
 | [68644 — 두 개 뽑아서 더하기](programmers/level1/68644/) | Lv.1 | Python | 2026-12-18 |
+| [42576 — 완주하지 못한 선수](programmers/level1/42576/) | Lv.1 | Python | 2026-12-18 |
 
-등록한 풀이: 9개
+등록한 풀이: 10개
 
 문제 원문 전체나 다른 사람의 풀이를 무단 복제하지 않고, 출처 링크와 직접 작성한 코드·설명을 중심으로 기록합니다.
