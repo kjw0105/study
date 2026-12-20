@@ -73,7 +73,10 @@ Windows PowerShell에서는 `gcc -std=c11 -Wall -Wextra solution.c -o solution.e
 | [1845 — 폰켓몬](programmers/level1/1845/) | Lv.1 | Python | 2026-12-20 |
 | [12906 — 같은 숫자는 싫어](programmers/level1/12906/) | Lv.1 | Python | 2026-12-20 |
 | [12909 — 올바른 괄호](programmers/level2/12909/) | Lv.2 | Python | 2026-12-20 |
+| [151137 — 자동차 종류 별 특정 옵션이 포함된 자동차 수 구하기](programmers/level2/151137/) | Lv.2 | SQL | 2026-12-20 |
+| [144855 — 카테고리 별 도서 판매량 집계하기](programmers/level3/144855/) | Lv.3 | SQL | 2026-12-20 |
+| [59042 — 없어진 기록 찾기](programmers/level3/59042/) | Lv.3 | SQL | 2026-12-20 |
 
-등록한 풀이: 14개
+등록한 풀이: 17개
 
 문제 원문 전체나 다른 사람의 풀이를 무단 복제하지 않고, 출처 링크와 직접 작성한 코드·설명을 중심으로 기록합니다.
