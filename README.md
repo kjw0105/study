@@ -72,7 +72,8 @@ Windows PowerShell에서는 `gcc -std=c11 -Wall -Wextra solution.c -o solution.e
 | [120854 — 배열 원소의 길이](programmers/level0/120854/) | Lv.0 | Python | 2026-12-20 |
 | [1845 — 폰켓몬](programmers/level1/1845/) | Lv.1 | Python | 2026-12-20 |
 | [12906 — 같은 숫자는 싫어](programmers/level1/12906/) | Lv.1 | Python | 2026-12-20 |
+| [12909 — 올바른 괄호](programmers/level2/12909/) | Lv.2 | Python | 2026-12-20 |
 
-등록한 풀이: 13개
+등록한 풀이: 14개
 
 문제 원문 전체나 다른 사람의 풀이를 무단 복제하지 않고, 출처 링크와 직접 작성한 코드·설명을 중심으로 기록합니다.
